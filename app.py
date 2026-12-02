@@ -17,6 +17,8 @@ CATEGORIAS = [
     "Rede/Cabos",
     "Licença/Software",
     "Itens",
+    "Projetores",
+    "Eletrônicos",
 ]
 STATUS_OPCOES = ["Disponível", "Em Uso", "Manutenção", "Descartado"]
 
